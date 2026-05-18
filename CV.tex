@@ -97,9 +97,9 @@ Back-end microservices development in a high-load fintech environment.
     \item
         \textbf{Programming Languages:} C++/C (advanced), Assembly (advanced), Go, Python;
     \item
-        \textbf{Frameworks \& Libraries:} userver (Yandex asynchronous C++ framework);
+        \textbf{Frameworks \& Libraries:} userver (Yandex asynchronous C++ framework), LLVM;
     \item
-        \textbf{Systems \& Tools:} Git (GitHub, GitLab), CI/CD, Linux (advanced user), Bash, Make, CMake, Kafka;
+        \textbf{Systems \& Tools:} Git (GitHub, GitLab), CI/CD, Linux (advanced user), Bash, Make, CMake, Docker, Kubernetes, Kafka, Grafana, Loki;
     \item
         \textbf{Databases \& Storage:} PostgreSQL, MongoDB, S3, graph database design, low-level file structure implementation;
     \item
@@ -108,6 +108,19 @@ Back-end microservices development in a high-load fintech environment.
 
 % Experience
 \section*{Professional Experience}
+
+\cvsubsection{Compiler Developer | Scy Programming Language}
+\href{https://github.com/kxigor/scy_program_laungage}{\color{accent}\faExternalLink~ Project Repository}
+\begin{itemize}[leftmargin=*, topsep=4pt]
+    \item
+        Designed and implemented Scy, a statically-typed C-like programming language, with a full from-scratch compilation pipeline
+    \item
+        Built each stage end-to-end: lexer, recursive-descent parser, AST module, semantic analyzer with scope and type checking, and LLVM IR code generator producing native executables via the LLVM toolchain
+    \item
+        Supported core language features including functions with parameters, local variables, if/else control flow, and comparison/arithmetic expressions over a clean recursive-descent grammar
+    \item
+        Developed an AST printer and Graphviz/DOT visualizer for debugging; set up a Dockerized multi-compiler (clang/gcc) build with CMake presets and a CTest suite
+\end{itemize}
 
 \cvsubsection{Back-end Developer | Graph Database Project}
 \href{https://github.com/kxigor/GraphDB/blob/docs/docs/storage/struct.md}{\color{accent}\faExternalLink~ Project Repository}
